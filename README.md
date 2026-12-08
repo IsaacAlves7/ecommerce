@@ -3,7 +3,23 @@
 
 Outro ponto interessante sobre PDVs, além da conexão com pinpads, é sobre os **totens de autoatendimento** (self-service point of sale (POS) system), como os do McDonald’s, Burger King ou redes de varejo como Lojas Americanas, que já são um outro nível de sistema, bem diferente da relação simples `PDV ↔ pinpad`. Ali não estamos falando só de um “canal de comunicação”, mas de um sistema embarcado completo com software de alto nível, mesmo que visualmente pareça “só uma TV Android com touch”.
 
-O totem é um sistema embarcado de aplicação, rodando sobre um SO completo, usando protocolos web modernos para backend e, quando necessário, protocolos TEF proprietários para pagamento. Ele substitui o vendedor humano porque implementa exatamente a lógica que antes estava distribuída entre PDV, operador e gerente, só que de forma automatizada, controlada e escalável.
+Lembrando que TEF é só um dos jeitos de cobrar num kiosk, não é obrigatório. Pensa assim: *O que é TEF de verdade:* É quando o kiosk fala com um software de TEF instalado no Windows/Linux, que por sua vez fala com o Pinpad físico e com a adquirente. Ex: PayGo, TEF Elgin, SiTef, TEF Lynx. É o modelo mais usado em PDV de loja e restaurante porque é robusto, homologado e aceita tudo: crédito, débito, voucher, pix no pinpad, etc.
+
+Mas o kiosk pode usar outros modelos:
+
+- *POS / Pinpad integrado via API:* O kiosk fala direto com o pinpad por serial/USB ou rede, sem o software de TEF no meio. Mais comum em kiosk Android.
+- *Gateway de pagamento / e-commerce:* O kiosk nem usa pinpad. Gera QR Code Pix, link de pagamento, ou o cliente paga no celular. Muito comum em kiosk de autoatendimento simples, estacionamento, lanchonete.
+- *mPOS / maquininha via Bluetooth:* Kiosk mais barato usa uma maquininha acoplada, tipo PagBank, Mercado Pago Point.
+- *Pagamento embarcado do fabricante:* Totens da Diebold, Gertec, etc, já vêm com módulo próprio de pagamento.
+
+Quando TEF faz sentido: Quando tu precisa de conciliação fiscal forte, TEF + NFCe/SAT, multi-adquirente, e operação 24h sem depender de internet do celular do cliente.
+
+Quando não faz: Kiosk que só aceita Pix, kiosk de consulta/pedido que o pagamento é no caixa, kiosk web que roda no navegador e usa gateway.
+
+> [!Important]
+> Então resumindo: todo kiosk precisa de _algum_ meio de pagamento, mas nem todo kiosk precisa de TEF.
+
+Tu tá pensando em montar um kiosk pra quê? PDV, food service, estacionamento? Que muda total a arquitetura. O totem é um sistema embarcado de aplicação, rodando sobre um SO completo, usando protocolos web modernos para backend e, quando necessário, protocolos TEF proprietários para pagamento. Ele substitui o vendedor humano porque implementa exatamente a lógica que antes estava distribuída entre PDV, operador e gerente, só que de forma automatizada, controlada e escalável.
 
 Na prática, o totem é um **terminal de autoatendimento (self-service kiosk)**. Ele é um computador embarcado — normalmente um SoC ARM ou x86 — rodando um *sistema operacional completo*, quase sempre Android (AOSP customizado), Linux embarcado ou Windows IoT. Diferente do pinpad, esse sistema *executa lógica de negócio*, toma decisões, controla fluxo de compra, integra meios de pagamento, aplica regras fiscais, conversa com backend, gerencia estado de sessão e lida com exceções. Isso, por definição, já caracteriza um sistema embarcado moderno, mesmo usando um SO “grande”.
 
