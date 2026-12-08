@@ -1,9 +1,11 @@
 # 📱 Totens - Self-Service Kiosk
 <a href=""><img src="https://github.com/user-attachments/assets/d2e0b306-8960-4990-b4ea-0d5468021be0" align="right" height="177"></a>
 
-Outro ponto interessante sobre PDVs, além da conexão com pinpads, é sobre os **totens de autoatendimento** (self-service point of sale (POS) system), como os do McDonald’s, Burger King ou redes de varejo como Lojas Americanas, que já são um outro nível de sistema, bem diferente da relação simples `PDV ↔ pinpad`. Ali não estamos falando só de um “canal de comunicação”, mas de um sistema embarcado completo com software de alto nível, mesmo que visualmente pareça “só uma TV Android com touch”.
+Outro ponto interessante sobre PDVs, além da conexão com pinpads, é sobre os **totens de autoatendimento** (self-service point of sale (POS) system), como os do McDonald’s, Burger King ou redes de varejo como Lojas Americanas, que já são um outro nível de sistema, bem diferente da relação simples `PDV ↔ pinpad`. 
 
-Lembrando que TEF é só um dos jeitos de cobrar num kiosk, não é obrigatório. Pensa assim: O que é TEF de verdade: É quando o kiosk fala com um software de TEF instalado no Windows/Linux, que por sua vez fala com o Pinpad físico e com a adquirente. Ex: PayGo, TEF Elgin, SiTef, TEF Lynx. É o modelo mais usado em PDV de loja e restaurante porque é robusto, homologado e aceita tudo: crédito, débito, voucher, pix no pinpad, etc.
+Ali não estamos falando só de um “canal de comunicação”, mas de um sistema embarcado completo com software de alto nível, mesmo que visualmente pareça “só uma TV Android com touch”.
+
+Outro ponto é sobre a TEF, lembrando que TEF é só um dos jeitos de cobrar num kiosk, não é obrigatório. Pensa assim: O que é TEF de verdade: É quando o kiosk fala com um software de TEF instalado no Windows/Linux, que por sua vez fala com o Pinpad físico e com a adquirente. Ex: PayGo, TEF Elgin, SiTef, TEF Lynx. É o modelo mais usado em PDV de loja e restaurante porque é robusto, homologado e aceita tudo: crédito, débito, voucher, pix no pinpad, etc.
 
 Mas o kiosk pode usar outros modelos:
 
